@@ -1,0 +1,225 @@
+Samurai Shodown RPG (Shinsetsu Samurai Spirits: Bushidou Retsuden) for Sega Saturn — English translation
+
+Unofficial English translation of 真説サムライスピリッツ 武士道烈伝 (Sega Saturn, T-3112G, Japan, SNK 1997).
+
+Patch version: v1.0 · Date: 2026-11-25
+
+This patch is applied to the ORIGINAL JAPANESE Sega Saturn game. It does not work on the PlayStation version, which has its own patch.
+Before and after
+
+In game
+
+What's included
+
+The whole script: prologues of the eight heroes, both stories (Weeping Flower and Evil Heaven), each character's short stories, endings and the special "This is the shop" program.
+Menus, battle, techniques, items, equipment, shops, place and enemy names.
+System messages, plus the Saturn's internal RAM and cartridge RAM messages.
+The text intro ("Year 8 of the Tenmei era…").
+Redrawn graphic text:
+title logo ("SAMURAI SHODOWN — The true legend of Bushido") and title menu;
+character and story selection;
+shop signs;
+battle buttons and gauges;
+"One moment..." and the "Cut!" brush caption.
+Distinct character voices: American English for most of the cast, British English for Ukyo, Charlotte's French, Cham Cham and Tam Tam's pidgin, Galford's CAPS, Earthquake's "GF", Gen-an's "ke"…
+The same voices, glossary and decisions as the PlayStation version by the same author.
+What you need
+
+Your own copy of the game. It is not included.
+Check that your image matches this one:
+File	SHA-1	CRC32
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 1).bin	7c4c82f6e69c73ceaeb7971e7a5823a19b773b2c	e05756ef
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 2).bin	360a1b86e9ccf74ec89e33640a5b02a9c41bb10d	ee483c2a
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 3).bin	fd8c95c412769f5e8bd2af32fde3fc86aa319703	ec9c13df
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 4).bin	6ae8139d88bb58e38e6680d592809cf10af10a76	a7c4d775
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 5).bin	92d4eed721392c649dabdb9e537e7d4cb79538b0	960c0e41
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 6).bin	b88526d2746c43c64dbddfc589bf032235fcb68e	d2d2e51c
+The patch only changes track 1 (data). The other tracks are copied as they are.
+If your copy is a single .bin with every track, that's fine: the patcher detects it.
+Track 1 is what matters. If its SHA-1 matches, the patch works.
+Installation
+
+Windows
+
+Download and unzip the latest file from Releases.
+Copy your game's .cue and .bin files into the parche folder.
+Double-click Apply_on_Windows.bat (needs Python 3).
+… (EN).bin and … (EN).cue will be created in the same folder. It is a single-.bin image with all 6 tracks.
+Manual alternative: open Delta Patcher, choose your (Track 1).bin, the .bps file and click Apply patch. Keep the original (Track 2–6).bin files next to the .cue.
+
+macOS
+
+Download and unzip the latest file from Releases.
+Copy your game's .cue and .bin files into the parche folder.
+Double-click Apply_on_Mac.command.
+If macOS blocks it: right-click → Open → Open.
+If you don't have Python 3, the script tells you how to install it.
+… (EN).bin and … (EN).cue will be created.
+Terminal alternative (macOS):
+
+python3 apply_translation.py "/full/path/to/Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan).cue"
+Linux
+
+python3 apply_translation.py "/full/path/to/Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan).cue"
+Expected result (translated data track): SHA-1 b7e3e5fc3b55d8ca5fad7612783c0205a59b089e, CRC32 99458a24. The patcher checks it automatically.
+
+How to play
+
+Tested on RetroArch with Beetle Saturn and the Japanese v1.01 BIOS. Load the (EN).cue file. The game saves to internal RAM; the memory cartridge ("Backup Memory" in Beetle Saturn) works too.
+
+Translation decisions
+
+Item	Decision	Reason
+Title logo	"SAMURAI SHODOWN — The true legend of Bushido", redrawn	The series' Western name
+Character names	Official Western names of the series (Haohmaru, Nakoruru, Galford, Ukyo, Genjuro, Cham Cham…)	Project preference
+Ukyo's dialogue	British English	He is extremely polite and refined
+Charlotte's French words	Kept	Part of her identity
+Techniques with Japanese names	Romanized ("Kogetsuzan", "Tenha Danku Retsuzan")	As in the Western releases
+Battle buttons	ATK · TEC · RUN · SCT · ITM · DEF · ANN · FRM	Each box fits 3 letters
+Rage gauge	IRE	"RAGE" does not fit in 13 pixels
+Item names in shop lists	Abbreviated to 12 letters ("Pnts.", "Sndls.", "Brclt.")	List width
+"SAMURAI SPIRITS / ROLE PLAYING GAME" intro card	Kept	Already in English
+End credits	Kept	Already in English
+SNK・フジテレビ・ASATSU	Kept	Company credits
+Save file name	Kept in Japanese	Shown by the console's data manager
+Full glossary: docs/glossary_v1.0.csv · Character voices: docs/style_guide.md · Decisions: docs/translation_decisions.md
+
+Known issues
+
+RetroArch save states made with another version of the game or patch keep that version's text in memory. Start from boot, or load a save stored in the console's memory.
+The hidden Saturn-only "Omake" mode (spoken interviews) has not been checked.
+This is a first release: the game is very long and could not be played through entirely. If you find untranslated or cut-off text or a typo, please report it (see below).
+How to report a bug
+
+Open an issue with the "Report a bug" template (docs/report_bug.md) and include:
+
+Patch version and emulator/console, with version and core.
+Where it happens: story, character, screen, what you were doing.
+What you expected and what you saw: cut-off text, untranslated text, typo, crash, etc.
+A screenshot and, if possible, a save or RetroArch state just before the problem.
+For crashes: does it also happen with the original game?
+Typos and style suggestions are welcome too.
+
+Credits
+
+Translation, tools and testing: FuchikomaRed
+Fonts: Kaushan Script (SIL Open Font License) for the brush lettering; custom pixel fonts.
+Legal notice
+
+Non-profit fan project, not affiliated with SNK, Fuji Television, ASATSU or SEGA. No copyrighted content is distributed: only binary differences. You need your own legal copy of the game.
+
+Version history
+
+See CHANGELOG.md.
+
+Versión en español: busca la traducción al español del mismo autor (Shinsetsu Samurai Spirits para Sega Saturn — Traducción al español).
+----------------------------------------------------------------------------------------------------------------------------------------
+
+Shinsetsu Samurai Spirits: Bushidou Retsuden (Sega Saturn) — Traducción al español
+
+Traducción no oficial al español de España de 真説サムライスピリッツ 武士道烈伝 (Sega Saturn, T-3112G, Japón, SNK 1997).
+
+Versión del parche: v1.0 · Fecha: 2026-11-25
+
+Este parche se aplica al juego ORIGINAL JAPONÉS de Sega Saturn. No sirve para la versión de PlayStation, que tiene su propio parche.
+Antes y después
+
+En el juego
+
+Qué incluye
+
+Todo el guion: prólogos de los ocho protagonistas, las dos historias («La flor que llora» y «El cielo maligno»), las historias cortas de cada personaje, finales y el programa especial «Esto es la tienda».
+Menús, combate, técnicas, objetos, equipo, tiendas, nombres de lugar y de enemigo.
+Mensajes del sistema, de la memoria interna y del cartucho de memoria de la Saturn.
+Introducción con texto («Año 8 de la era Tenmei…»).
+Fuente ampliada con tildes, ñ, ¿ y ¡: el texto se compone al vuelo y el japonés restante no se ve afectado.
+Textos gráficos redibujados:
+logotipo del título («SAMURAI SPIRITS — La verdadera leyenda del Bushido») y menú del título;
+selección de personaje y de historia;
+carteles de las tiendas;
+botones y marcador del combate;
+«Un momento...» y el rótulo de pincel «¡Corta!».
+Las mismas voces, glosario y decisiones que la versión de PlayStation del mismo autor.
+Qué necesitas
+
+Tu propia copia del juego. No se incluye.
+Comprueba que tu imagen coincide con esta:
+Archivo	SHA-1	CRC32
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 1).bin	7c4c82f6e69c73ceaeb7971e7a5823a19b773b2c	e05756ef
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 2).bin	360a1b86e9ccf74ec89e33640a5b02a9c41bb10d	ee483c2a
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 3).bin	fd8c95c412769f5e8bd2af32fde3fc86aa319703	ec9c13df
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 4).bin	6ae8139d88bb58e38e6680d592809cf10af10a76	a7c4d775
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 5).bin	92d4eed721392c649dabdb9e537e7d4cb79538b0	960c0e41
+Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan) (Track 6).bin	b88526d2746c43c64dbddfc589bf032235fcb68e	d2d2e51c
+El parche solo modifica la pista 1 (datos). Las demás pistas se copian tal cual.
+Si tu copia está en un único .bin con todas las pistas, no pasa nada: el aplicador la reconoce.
+Lo importante es la pista 1. Si su SHA-1 coincide, el parche funciona.
+Instalación
+
+Windows
+
+Descarga y descomprime el último archivo de Releases.
+Copia tu .cue y tus .bin del juego en la carpeta parche.
+Haz doble clic en Aplicar_en_Windows.bat (necesita Python 3).
+Se crearán … (ES).bin y … (ES).cue en la misma carpeta. Es una imagen de un solo .bin con las 6 pistas.
+Alternativa manual: abre Delta Patcher, elige tu (Track 1).bin, el archivo .bps y pulsa Apply patch. Conserva los (Track 2–6).bin originales junto al .cue.
+
+macOS
+
+Descarga y descomprime el último archivo de Releases.
+Copia tu .cue y tus .bin del juego en la carpeta parche.
+Haz doble clic en Aplicar_en_Mac.command.
+Si macOS lo bloquea: clic derecho → Abrir → Abrir.
+Si no tienes Python 3, el script te indicará cómo instalarlo.
+Se crearán … (ES).bin y … (ES).cue.
+Alternativa en Terminal (macOS):
+
+python3 aplicar_traduccion.py "/ruta/completa/a/Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan).cue"
+Linux
+
+python3 aplicar_traduccion.py "/ruta/completa/a/Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan).cue"
+Resultado esperado (pista de datos traducida): SHA-1 7f3412c65ce37eefce637f13489b3ea152331e43, CRC32 a4acd959. El aplicador lo comprueba solo.
+
+Cómo jugar
+
+Probado en RetroArch con Beetle Saturn y la BIOS japonesa v1.01. Carga el archivo (ES).cue. La partida se guarda en la memoria interna; también funciona con el cartucho de memoria («Backup Memory» en Beetle Saturn).
+
+Decisiones de traducción
+
+Elemento	Decisión	Motivo
+Nombres de personaje	Nombres occidentales oficiales de la saga (Haohmaru, Nakoruru, Galford, Ukyo, Genjuro, Cham Cham…)	Preferencia del proyecto
+Técnicas con nombre japonés	Romanizadas («Kogetsuzan», «Tenha Danku Retsuzan»)	Como en las versiones occidentales
+Logotipo del título	«SAMURAI SPIRITS — La verdadera leyenda del Bushido», redibujado	Decisión del proyecto
+Botones de combate	ATQ · TÉC · ESC · DIS · OBJ · DEF · ANQ · FRM; marcador PV / KI / IRA	Cada casilla admite 3 letras
+Moneda 金	Icono «¤» en listas; «oro» en diálogo	No cabía «oro» en las cajas de la tienda
+Nombres de objeto en la tienda	Abreviados a 12 letras («Pol.», «Sand.», «Esenc.»)	Ancho de la lista
+Rótulo «SAMURAI SPIRITS / ROLE PLAYING GAME»	Se mantiene	Ya está en inglés
+Créditos finales	Se mantienen	Ya están en inglés
+Noren, banderolas e ilustraciones caligrafiadas	Se mantienen	Decorado
+SNK・フジテレビ・ASATSU	Se mantiene	Créditos de empresa
+Nombre del archivo de guardado	Se mantiene en japonés	Lo muestra el gestor de datos de la consola
+Glosario completo: docs/glosario_v1.0.csv · Voces de los personajes: docs/criterios_de_estilo.md · Decisiones: docs/decisiones_de_traduccion.md
+
+Problemas conocidos
+
+Los estados de RetroArch creados con otra versión del juego o del parche conservan en memoria los textos de esa versión. Empieza desde el arranque del juego o carga una partida guardada en la memoria de la consola.
+El modo oculto «Omake» (entrevistas habladas, exclusivo de Saturn) no se ha revisado.
+Es una primera versión: el juego es muy largo y no se ha podido recorrer entero. Si encuentras texto sin traducir, cortado o una errata, repórtalo (ver abajo).
+Cómo reportar un fallo
+
+Abre un issue con la plantilla «Reportar fallo» (docs/reportar_fallo.md) e incluye:
+
+Versión del parche y emulador/consola, con versión y núcleo.
+Dónde ocurre: historia, personaje, pantalla, qué estabas haciendo.
+Qué esperabas y qué viste: texto cortado, sin traducir, errata, cuelgue, etc.
+Captura de pantalla y, si puedes, partida guardada o estado de RetroArch justo antes del fallo.
+Si es un cuelgue: ¿ocurre también con el juego original?
+Erratas y sugerencias de estilo también son bienvenidas.
+
+Créditos
+
+Traducción, herramientas y pruebas: FuchikomaRed
+Fuentes usadas: Kaushan Script (SIL Open Font License) para los rótulos caligrafiados; fuentes de píxeles propias.
+Aviso legal
+
+Proyecto de aficionados sin ánimo de lucro, no afiliado a SNK, Fuji Television, ASATSU ni SEGA. No se distribuye ningún contenido con derechos de autor: solo diferencias binarias. Necesitas tu propia copia legal del juego.
